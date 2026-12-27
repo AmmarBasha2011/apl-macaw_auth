@@ -1,0 +1,20 @@
+{
+  "name": "macaw_auth",
+  "package": "macaw-auth",
+  "version": "1.0.0",
+  "title": "مكتبة macaw_auth للغة APL",
+  "description": "مكتبة macaw_auth للغة APL. كلمات عربية للغة APL تلف حزمة macaw_auth.",
+  "entry": "macaw_auth_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "macaw-auth"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "macaw_auth"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-macaw_auth"
+}
