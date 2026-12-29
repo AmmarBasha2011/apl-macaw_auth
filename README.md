@@ -1,3 +1,5 @@
+Last updated: 2026-12-27
+
 # مكتبة macaw_auth للغة APL
 
 مكتبة macaw_auth للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `macaw_auth`.
